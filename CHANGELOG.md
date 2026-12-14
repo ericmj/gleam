@@ -5,7 +5,7 @@
 
 # Changelog
 
-## Unreleased
+## v1.20.0-rc1 - 2026-12-14
 
 ### Compiler
 
